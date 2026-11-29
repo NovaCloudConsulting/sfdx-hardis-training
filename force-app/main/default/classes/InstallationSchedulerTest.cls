@@ -83,4 +83,4 @@ private class InstallationSchedulerTest {
         Test.stopTest();
         System.assert(allowed.isEmpty(), 'With no panel batch, nothing can be scheduled');
     }
-n/ 
+}
