@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: 5a42fb64-fac0-4623-95a8-404140fb4984
+    label: Handover Upsert
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HandoverItemData
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
