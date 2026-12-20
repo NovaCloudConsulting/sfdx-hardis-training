@@ -281,3 +281,8 @@ useSmartDeploymentTests: false
 allowedPromotionSteps:
   - source: uat
     target: preprod
+disableDeploymentActions: false
+disablePullRequestComments: false
+enableSplitDeploymentJobs: false
+skipDeploymentWithoutMetadataChanges: true
+monitoringRepository: https://github.com/nicodemoulin/sfdx-hardis-training-monitoring.git
